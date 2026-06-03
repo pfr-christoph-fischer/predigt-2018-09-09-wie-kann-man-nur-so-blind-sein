@@ -1,0 +1,3 @@
+# Wie kann man nur so blind sein?
+
+"Glauben heißt nicht wissen." "Glauben, das ist nur für die Kirche." Im Gegensatz zu den biblischen Geschichten scheint Glaube in Betracht meines Alltags oft blind für die harte Realität des Lebens zu sein. Oder doch nicht? Wer ist denn nun blind und wem wird am Ende geholfen? Ein Experiment zum Thema Blindheit, Realität und Glaube...
