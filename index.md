@@ -10,7 +10,7 @@ summary: "\"Glauben heißt nicht wissen.\" \"Glauben, das ist nur für die Kirch
 source: pfarrplaner
 source_id: "142@www.pfarrplaner.de"
 cover_alt: "Titelbild zur Predigt \"Wie kann man nur so blind sein?\"."
-audio: audio.mp3
+audio: wie-kann-man-nur-so-blind-sein.mp3
 audio_duration: "31:19"
 legacy_id: 142
 events:
